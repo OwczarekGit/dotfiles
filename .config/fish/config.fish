@@ -16,5 +16,5 @@ if status is-interactive
 
     fzf --fish | source
 
-    fish_vi_key_bindings
+    set --global fish_key_bindings fish_vi_key_bindings
 end
